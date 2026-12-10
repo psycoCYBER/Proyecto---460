@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { HashRouter, Route, Routes } from "react-router-dom";
 import PreferencesBar, {
   type ColorScheme,
   type FontSizeType,
@@ -106,7 +106,7 @@ function App() {
   const currentColors = COLOR_THEMES[colorScheme];
 
   return (
-    <BrowserRouter>
+    <HashRouter>
       <div
         style={{
           minHeight: "100vh",
@@ -162,7 +162,7 @@ function App() {
 
         <Footer message="Proyecto INF460 - Desarrollo Web Front-End" />
       </div>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
